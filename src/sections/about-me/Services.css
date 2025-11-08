@@ -13,10 +13,9 @@
 }
 
 .services-container{
-    display: flex;
-    align-items: start;
-    justify-content: flex-start;
-    align-content: flex-start;
+    display: flex;   
+    flex-wrap: wrap;
+    justify-content: center;
     text-align: center;
     color: whitesmoke;
 }
@@ -27,11 +26,12 @@
     align-items: center;
     background: linear-gradient(to bottom, whitesmoke, #2F2C29, #2F2C29);       
     border-radius: 20px; 
-    max-width: 300px;
+    width: 300px;
     margin: 20px;
     min-height: 400px;
     box-shadow: 0 0 10px #7c654f8f;
     overflow: hidden;
+    padding: 0;
 }
 
 .services-card img{
@@ -40,8 +40,7 @@
     box-shadow: 0 0 5px #2F2C29;
 }
 
-.services-card h2{
-    position: relative;    
+.services-card strong{  
     color: wheat;
     width: 100%;
     padding: 10px;

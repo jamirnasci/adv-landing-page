@@ -5,3 +5,21 @@
 .questions-section h1{
     color: #2F2C29;
 }
+
+/* Quando o item está aberto */
+.accordion-button:not(.collapsed) {
+  background-color: whitesmoke; /* cor de fundo */
+  color: #2F2C29; /* cor do texto */
+  box-shadow: none; /* remove o sombreamento azul padrão */
+}
+
+/* Quando o item está fechado */
+.accordion-button.collapsed {
+  background-color: whitesmoke; /* cor padrão */
+  color: #2F2C29;
+}
+
+.accordion-button:focus {
+  border-color: #007bff; /* muda a borda */
+  box-shadow: 0 0 5px  #2F2C29;/* cor de foco */
+}
