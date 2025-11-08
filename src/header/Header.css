@@ -1,0 +1,16 @@
+header{
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(to bottom,  #2F2C29, #252321);
+    color: whitesmoke;
+    z-index: 1;
+}
+
+header h2{
+    letter-spacing: 2px;
+    margin: 0px;
+}

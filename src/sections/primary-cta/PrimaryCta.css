@@ -1,0 +1,106 @@
+.primary-cta {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.1)), url('img/bg.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: right top;
+    height: 100vh;
+}
+
+.primary-cta-title {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: start;
+    margin: 20px;
+    max-width: 550px;
+    color: wheat;
+}
+.cta-profile{
+    margin: 20px;
+}
+.profile-photo{
+    display: none;
+}
+
+.primary-cta-title h1 {
+    color: rgb(255, 241, 216);
+    font-size: 2.5em;
+}
+
+.primary-cta-title p {
+    margin-top: 10px;
+}
+
+.primary-cta a {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: linear-gradient(to top, #1da74f, #25D366);
+    box-shadow: 0 0 5px rgba(53, 45, 32, 0.493);
+    text-decoration: none;
+    font-size: 1.2em;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    transition: ease 0.4s;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.9);
+}
+
+.primary-cta a i {
+    margin-right: 10px;
+}
+
+.primary-cta a:hover {
+    transform: translateY(2);
+}
+
+@media screen and (max-width: 768px) {
+    .primary-cta {
+        flex-direction: column;        
+        background: linear-gradient(to top, #2F2C29, #635c56);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: right top;
+        align-items: center;
+        height: auto;
+        text-align: center;
+    }
+
+    .primary-cta h1 {
+        font-size: 2em;
+        color: rgb(255, 241, 216);
+        text-shadow: 0 0 5px black;
+    }
+
+    .primary-cta p {
+        color: rgb(255, 241, 215);  
+        margin-top: 30px;
+        font-size: 1.2em;   
+        text-shadow: 0 0 2px black;   
+    }
+
+    .profile-photo{
+        display: block;
+        height: 400px;
+    }
+
+    .primary-cta a {
+        align-self: center;
+        margin-top: 0px;
+        margin-bottom: 10px;
+    }
+
+    .cta-profile{
+        margin: 0px;
+        display: flex;
+        flex-direction: column;        
+        justify-content: baseline;
+        align-items: center;
+        width: 100%;    
+    }
+}
